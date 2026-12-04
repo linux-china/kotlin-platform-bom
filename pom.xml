@@ -30,7 +30,7 @@
   </developers>
 
   <properties>
-    <kotlin.version>2.5.0-RC2</kotlin.version>
+    <kotlin.version>2.5.0</kotlin.version>
     <!--web development & GUI-->
     <ktor.version>3.6.2</ktor.version>
     <!--system management & monitor-->
@@ -63,7 +63,7 @@
     <spek.version>1.2.1</spek.version>
     <assertj-core-kotlin.version>0.2.1</assertj-core-kotlin.version>
     <assertk.version>0.28.1</assertk.version>
-    <mockk.version>1.14.12</mockk.version>
+    <mockk.version>1.14.13</mockk.version>
     <strikt.version>0.35.1</strikt.version>
     <!--network-->
     <khttp.version>1.0.0</khttp.version>
